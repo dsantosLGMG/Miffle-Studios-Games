@@ -373,6 +373,17 @@ img {
     box-shadow: 0 0 10px var(--accent-gold);
 }
 
+.sector-badge--hiatus {
+    background: rgba(240, 189, 36, 0.1);
+    border-color: rgba(240, 189, 36, 0.36);
+    color: #fde68a;
+}
+
+.sector-badge--hiatus .pulse-dot {
+    background: #f59e0b;
+    box-shadow: 0 0 10px rgba(245, 158, 11, 0.85);
+}
+
 /* Buttons */
 .btn {
     display: inline-flex;
@@ -533,6 +544,53 @@ img {
     font-size: 1.1rem;
     color: var(--text-muted);
     max-width: 600px;
+}
+
+.hiatus-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    max-width: 600px;
+    padding: 1rem 1.2rem;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(19, 25, 38, 0.84), rgba(157, 0, 255, 0.11));
+    border: 1px solid rgba(240, 189, 36, 0.32);
+    border-left: 3px solid var(--accent-gold);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.hiatus-banner-icon {
+    color: var(--accent-gold);
+    font-size: 1.05rem;
+    line-height: 1.45;
+    flex-shrink: 0;
+}
+
+.hiatus-banner-text {
+    font-size: 0.9rem;
+    line-height: 1.58;
+    color: #cbd5e1;
+}
+
+.hiatus-banner-text strong {
+    color: var(--accent-gold);
+    font-weight: 700;
+}
+
+.hiatus-banner-text a {
+    color: var(--accent-gold);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(240, 189, 36, 0.5);
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.hiatus-banner-text a:hover {
+    color: #fde68a;
+    text-decoration-color: #fde68a;
 }
 
 .hero-actions {
@@ -801,6 +859,13 @@ img {
     background: rgba(240, 189, 36, 0.12);
     border-color: rgba(240, 189, 36, 0.35);
     color: var(--accent-gold);
+}
+
+.game-badge--archived,
+.game-card.is-featured .game-badge--archived {
+    background: rgba(240, 189, 36, 0.08);
+    border-color: rgba(240, 189, 36, 0.28);
+    color: #fcd34d;
 }
 
 .game-card h3 {
