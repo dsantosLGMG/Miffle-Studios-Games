@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devlog Archive &amp; Roadmap | Miffle Studios Interactive</title>
+    <meta name="description" content="Engineering devlogs, Luau architecture notes, PBR MaterialVariant lighting passes, and roadmap milestones for Storage Unit Survival and Miffle Studios Interactive.">
+    <link rel="canonical" href="https://games.mifflestudios.com/devlogs">
+    <meta name="theme-color" content="#0b0f17">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Miffle Studios Interactive">
+    <meta property="og:title" content="Devlog Archive &amp; Roadmap | Miffle Studios Interactive">
+    <meta property="og:description" content="Follow development milestones across Storage Unit Survival, Godot narrative prototypes, and our Luau &amp; Blender 3D pipeline.">
+    <meta property="og:url" content="https://games.mifflestudios.com/devlogs">
+    <meta property="og:image" content="https://games.mifflestudios.com/logo.png">
+
+    <!-- Exclusive SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Typography & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ambient-backdrop" aria-hidden="true">
+        <div class="ambient-grid"></div>
+    </div>
+
+    <header class="site-header">
+        <nav class="nav-inner" aria-label="Primary navigation">
+            <a href="index.html" class="brand-link">
+                <img src="logo.png" alt="Miffle Studios logo" class="brand-logo">
+                <span class="brand-divider" aria-hidden="true"></span>
+                <span class="brand-wordmark">
+                    MIFFLE STUDIOS INTERACTIVE
+                    <span>SECTOR ALPHA</span>
+                </span>
+            </a>
+
+            <button
+                class="nav-toggle"
+                type="button"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation"
+            >
+                <span class="hamburger-lines" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+
+            <ul id="primary-navigation" class="nav-links">
+                <li><a href="index.html#games">Games</a></li>
+                <li><a href="index.html#pipeline">Studio Pipeline</a></li>
+                <li><a href="devlogs.html" class="is-active">Devlogs</a></li>
+                <li>
+                    <a href="https://mifflestudios.com" target="_blank" rel="noopener noreferrer">
+                        Main Agency &#8599;
+                    </a>
+                </li>
+                <li><a href="index.html#community" class="nav-cta">Community</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="nav-backdrop" aria-hidden="true"></div>
+
+    <main>
+        <section class="subpage-hero">
+            <div class="container">
+                <a href="index.html" class="breadcrumb-link">
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Interactive Showcase
+                </a>
+                <div class="sector-badge" style="margin-bottom: 1.25rem;">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    DEVLOG ARCHIVE &amp; ROADMAP
+                </div>
+                <h1 class="section-title" style="font-size: clamp(2.1rem, 4.5vw, 3.25rem); margin-bottom: 1rem;">
+                    Engineering Notes &amp; Build History
+                </h1>
+                <p class="section-subtitle" style="max-width: 720px;">
+                    Detailed milestone logs from Storage Unit Survival, Godot narrative tooling, and our modular Luau + Blender 3D production pipeline.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 2rem;">
+            <div class="container">
+                <div class="devlog-timeline">
+                    <article class="devlog-card">
+                        <div class="devlog-meta">
+                            <span class="version-pill">v0.4</span>
+                            <span class="devlog-tag">Storage Unit Survival &bull; Core Loop</span>
+                        </div>
+                        <h3>v0.4 Warehouse Floor Generation &amp; Roll-Up Door Timers</h3>
+                        <p>
+                            Built a server-authoritative floor generator that stitches infinite warehouse tiers together while tracking per-unit roll-up shutter states. Players receive audio-visual lockdown warnings before sheet-metal doors seal adjacent sectors.
+                        </p>
+                        <ul class="devlog-bullets">
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Deterministic floor module streaming</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Synchronized door open/close tween replication</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Emergency strobe &amp; shutter alarm cues</li>
+                        </ul>
+                    </article>
+
+                    <article class="devlog-card">
+                        <div class="devlog-meta">
+                            <span class="version-pill">v0.3</span>
+                            <span class="devlog-tag">3D Art &amp; Lighting &bull; Blender PBR</span>
+                        </div>
+                        <h3>v0.3 Custom PBR MaterialVariants &amp; Lighting Pass</h3>
+                        <p>
+                            Authored seamless concrete floor, corrugated metal shutter, and rusted catwalk PBR sets using Blender and SurfaceAppearance/MaterialVariant workflows. Tuned Future lighting shadows and fog falloff for tense close-quarters visibility.
+                        </p>
+                        <ul class="devlog-bullets">
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Custom albedo, normal, &amp; roughness maps</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Low-draw-call modular storage bays</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Warm sodium bulbs vs. cool shadow contrast</li>
+                        </ul>
+                    </article>
+
+                    <article class="devlog-card">
+                        <div class="devlog-meta">
+                            <span class="version-pill">v0.2</span>
+                            <span class="devlog-tag">Systems &amp; UI &bull; Survival Loop</span>
+                        </div>
+                        <h3>v0.2 Survival Stats HUD &amp; Loot Tables</h3>
+                        <p>
+                            Implemented the survival HUD displaying real-time health, hunger, and stamina alongside weighted tiered loot spawners across storage crates, supply lockers, and maintenance closets.
+                        </p>
+                        <ul class="devlog-bullets">
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Client-responsive HUD bars with sprint drain</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Common, Industrial, &amp; Vault rarity loot tiers</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Modular Luau inventory &amp; consumable hooks</li>
+                        </ul>
+                    </article>
+
+                    <article class="devlog-card">
+                        <div class="devlog-meta">
+                            <span class="version-pill" style="background: rgba(157, 0, 255, 0.16); border-color: rgba(157, 0, 255, 0.4); color: #e2b8ff;">UPCOMING v0.5</span>
+                            <span class="devlog-tag">Roadmap &bull; Multiplayer &amp; Audio</span>
+                        </div>
+                        <h3>v0.5 Lobby Matchmaking, Hazard AI &amp; Spatial Soundscape</h3>
+                        <p>
+                            Next milestone focuses on integrating our modular Luau round/lobby framework, dynamic warehouse hazard encounters, and directional spatial sound design across multi-floor stairwells.
+                        </p>
+                        <ul class="devlog-bullets">
+                            <li><i class="fa-solid fa-compass" aria-hidden="true"></i> Multi-floor squad lobby &amp; extraction rules</li>
+                            <li><i class="fa-solid fa-volume-high" aria-hidden="true"></i> Directional reverb &amp; shutter acoustics</li>
+                            <li><i class="fa-solid fa-network-wired" aria-hidden="true"></i> HttpService build telemetry hooks</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand-link">
+                        <img src="logo.png" alt="Miffle Studios logo" class="brand-logo">
+                        <span class="brand-divider" aria-hidden="true"></span>
+                        <span class="brand-wordmark">
+                            MIFFLE STUDIOS INTERACTIVE
+                            <span>SECTOR ALPHA</span>
+                        </span>
+                    </a>
+                    <p>
+                        The game development and interactive worlds division of Miffle Studios—crafting atmospheric survival worlds, branching narratives, and custom 3D pipelines.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Interactive Division</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#games">Featured Games</a></li>
+                        <li><a href="index.html#pipeline">Studio Pipeline</a></li>
+                        <li><a href="index.html#devlogs">Latest Roadmap</a></li>
+                        <li><a href="index.html">Showcase Home</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Miffle Network</h4>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="https://mifflestudios.com" target="_blank" rel="noopener noreferrer">
+                                Main Web &amp; IT Agency &#8599;
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://techtbs.mifflestudios.com" target="_blank" rel="noopener noreferrer">
+                                Tech Troubleshoots Portal &#8599;
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://archive.mifflestudios.com" target="_blank" rel="noopener noreferrer">
+                                Legacy Corporate Archive &#8599;
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Direct Contact</h4>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="mailto:dannymstc@gmail.com">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i> dannymstc@gmail.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://games.mifflestudios.com" target="_blank" rel="noopener noreferrer">
+                                games.mifflestudios.com &#8599;
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Miffle Studios Interactive. A division of Miffle Studios.</p>
+                <p>Sector Alpha &bull; Santa Clara, California</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js" defer></script>
+</body>
+</html>
